@@ -21,6 +21,7 @@ PS：SolidWorks测量出的delta是在全局坐标系下的，所以要注意正
 ![alt text](./images/image-12.png)
 
 因此平移向量为
+
 $$
 \boxed{
 p=
@@ -32,6 +33,7 @@ p=
 $$
 
 截图中的姿态角为：
+
 $$
 \boxed{\Phi=75.25^\circ,\qquad
 \Theta=161.75^\circ,\qquad
@@ -39,11 +41,13 @@ $$
 $$
 
 采用
+
 $$
 R=R_z(\Psi)R_y(\Theta)R_x(\Phi)
 $$
 
 其中
+
 $$
 R_x(\Phi)=
 \begin{bmatrix}
@@ -72,6 +76,7 @@ R_z(\Psi)=
 $$
 
 代入角度后：
+
 $$
 R_x(75.25^\circ)=
 \begin{bmatrix}
@@ -100,6 +105,7 @@ R_z(104.08^\circ)=
 $$
 
 相乘得到
+
 $$
 \boxed{
 R\approx
@@ -111,6 +117,7 @@ R\approx
 $$
 
 所以完整齐次变换矩阵为
+
 $$
 \boxed{
 T\approx
